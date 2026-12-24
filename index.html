@@ -173,16 +173,23 @@ summary{padding:12px 14px}summary span{margin:5px 0 0 16px;display:block}
     border-color:var(--accent);
     color:var(--accent);
 }
-@media (max-width:690px) {
+.brand { white-space:nowrap }
+@media (max-width:920px) {
+    .brand span { display:none }
+}
+@media (max-width:730px) {
     .hbuttons .how { display:none }
     .hbuttons a.repo { min-height:43px; padding:0 11px; gap:5px }
 }
-@media (max-width:465px) {
+@media (max-width:500px) {
     .hbuttons a[href="#origin"] { display:none }
 }
-@media (max-width:380px) {
+@media (max-width:420px) {
     .pack .size { display:none }
     .hbuttons a.repo { min-height:41px; padding:0 9px }
+}
+@media (max-width:340px) {
+    .repo span { display:none }
 }
 </style>
 </head>
